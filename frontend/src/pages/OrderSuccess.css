@@ -1,0 +1,166 @@
+.success-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8f8f8, #f1f1f1);
+  padding: 50px 20px;
+}
+
+.success-card {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 28px;
+  padding: 40px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.08);
+}
+
+.success-icon {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #24c768, #17a34a);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 42px;
+  font-weight: 800;
+}
+
+.success-card h1 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 12px;
+  color: #111;
+}
+
+.success-subtitle {
+  text-align: center;
+  color: #666;
+  font-size: 18px;
+  margin-bottom: 32px;
+}
+
+.success-details {
+  background: #fafafa;
+  border: 1px solid #ececec;
+  border-radius: 18px;
+  padding: 22px;
+  margin-bottom: 30px;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e9e9e9;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-row span {
+  color: #666;
+  font-size: 16px;
+}
+
+.detail-row strong {
+  color: #111;
+  font-size: 16px;
+}
+
+.ordered-items h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.ordered-item {
+  display: grid;
+  grid-template-columns: 90px 1fr auto;
+  gap: 18px;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid #ececec;
+}
+
+.ordered-item:last-child {
+  border-bottom: none;
+}
+
+.ordered-item img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 14px;
+  background: #f5f5f5;
+}
+
+.ordered-item h4 {
+  margin: 0 0 6px;
+  font-size: 20px;
+  color: #111;
+}
+
+.ordered-item p {
+  margin: 4px 0;
+  color: #666;
+}
+
+.success-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 34px;
+  flex-wrap: wrap;
+}
+
+.success-btn {
+  text-decoration: none;
+  padding: 14px 24px;
+  border-radius: 14px;
+  font-weight: 700;
+  font-size: 15px;
+  display: inline-block;
+}
+
+.primary-btn {
+  background: #cf102d;
+  color: #fff;
+}
+
+.secondary-btn {
+  background: #111;
+  color: #fff;
+}
+
+.primary-btn:hover,
+.secondary-btn:hover {
+  opacity: 0.92;
+}
+
+@media (max-width: 768px) {
+  .success-card {
+    padding: 24px;
+  }
+
+  .success-card h1 {
+    font-size: 30px;
+  }
+
+  .ordered-item {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .ordered-item img {
+    margin: 0 auto;
+  }
+
+  .detail-row {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
